@@ -1,30 +1,35 @@
 # 🚀 ERP & CRM Portal with Role-Based Access Control
 
-A full-stack ERP and CRM application built with React, Node.js, Express, and Supabase PostgreSQL.
-
-## 🔑 Demo Credentials for Evaluators
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **Admin** | `admin@erp.com` | `password123` |
-| **Sales** | `sales@erp.com` | `password123` |
-| **Warehouse** | `warehouse@erp.com` | `password123` |
-| **Accounts** | `accounts@erp.com` | `password123` |
+A full-stack ERP and CRM solution featuring Role-Based Access Control (RBAC), atomic stock deductions, dynamic sales challan generation, and automated CI/CD pipelines.
 
 ---
 
-## ✨ Features
+## 🌐 Live Deployment Links
 
-- **RBAC Authentication:** JWT-authenticated role management (Admin, Sales, Warehouse, Accounts).
-- **Customer CRM:** Manage leads, customer statuses, GST details, types, and follow-up notes with live search.
-- **Inventory & Stock Management:** Real-time stock logs, threshold alerts, and category location tracking.
-- **Sales Challans:** Automatic order number generation, stock snapshot capture, atomic stock reduction, and negative stock protection.
-- **Bonus Features:** PDF Challan export, CI/CD pipeline with GitHub Actions.
+- **Frontend Application:** [Live Vercel App](YOUR_VERCEL_URL_HERE)
+- **Backend API Service:** [Render Endpoint](https://fundsroom-erp-backend-9y0w.onrender.com)
+- **GitHub Repository:** [Ruchithak71/FundsRoom](https://github.com/Ruchithak71/FundsRoom)
 
 ---
 
-## 🛠️ Tech Stack
+## 🔑 Test Login Credentials
 
-- **Frontend:** React, TypeScript, Lucide Icons, jsPDF
-- **Backend:** Node.js, Express, TypeScript, bcryptjs, JWT
-- **Database:** Supabase (PostgreSQL)
+| Role | Email | Password | Permissions |
+| :--- | :--- | :--- | :--- |
+| **Admin** | `admin@erp.com` | `password123` | Full access across all modules |
+| **Sales** | `sales@erp.com` | `password123` | CRM Leads & Sales Challan creation |
+| **Warehouse** | `warehouse@erp.com` | `password123` | Inventory logging & stock management |
+| **Accounts** | `accounts@erp.com` | `password123` | Read-only financial & challan auditing |
+
+---
+
+## 🏗️ Architecture Overview
+
+```text
+[ React + TypeScript (Vercel) ] 
+               │
+               ▼ (REST API / JWT)
+[ Node.js + Express + TS (Render) ] ── (GitHub Actions CI/CD)
+               │
+               ▼ (SQL Pool)
+   [ Supabase PostgreSQL ]
