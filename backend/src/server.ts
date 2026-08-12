@@ -24,6 +24,10 @@ app.use('/api/inventory', inventoryRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/challans', challanRoutes);
 
+app.get('/', (req: Request, res: Response) => {
+  res.send('🚀 FundsRoom ERP & CRM Backend API is running!');
+});
+
 // Health check route
 app.get('/api/health', async (req: Request, res: Response): Promise<void> => {
   try {
