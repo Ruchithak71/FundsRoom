@@ -6,7 +6,7 @@ A full-stack ERP and CRM solution featuring Role-Based Access Control (RBAC), at
 
 ## 🌐 Live Deployment Links
 
-- **Frontend Application:** [Live Vercel App](YOUR_VERCEL_URL_HERE)
+- **Frontend Application:** [Live Vercel App](https://funds-room-pink.vercel.app/)
 - **Backend API Service:** [Render Endpoint](https://fundsroom-erp-backend-9y0w.onrender.com)
 - **GitHub Repository:** [Ruchithak71/FundsRoom](https://github.com/Ruchithak71/FundsRoom)
 
